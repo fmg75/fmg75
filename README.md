@@ -1,4 +1,4 @@
-### BIM · ingeniería estructural · agentes de IA
+### Diseño y modelado BIM · agentes de IA
 
 Construyo infraestructura abierta para que agentes de IA trabajen sobre modelos BIM reales de forma segura, auditable y reversible.
 
